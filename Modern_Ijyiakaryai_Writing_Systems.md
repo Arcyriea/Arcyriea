@@ -2,6 +2,8 @@
 
 **Updated reference document — 9 December 2026**
 
+This revision also records the relationship between the ancient guardian networks and the surviving Ulthyriakyiai mainframes.
+
 This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the newer design direction for the symbolic tradition. It distinguishes established decisions from working ideas and unresolved design questions so that proposals are not accidentally treated as canon.
 
 ## 1. Modern Ijyiakaryai: two writing systems
@@ -31,6 +33,16 @@ The modern alphabetic system therefore has a relatively direct orthographic rela
 Ulthyriakyiai emerged as the Niariekyiai, Hayakiyiai, and Merassyilri civilizations blended into one civilization. Their writing traditions did not simply remain three separate scripts used side by side. Their components and conventions merged into one integrated symbolic writing tradition.
 
 The unified system draws on all three ancestral traditions, while changing how some inherited forms are used. It is a cultural synthesis, not a literal preservation of three untouched scripts.
+
+The convergence of the three cultures and the emergence of early Phuryiai both predate the Great Elven Tragedy of **18,247 BC**. The tragedy therefore did not create Phuryiai or cause the three cultures to merge; both developments had already taken place.
+
+### 2.3 Kulsirakyil and Sulmakaraik: lost symbolic-script heritage
+
+Kulsirakyil and Sulmakaraik also possessed extensive collections and traditions of symbolic writing in antiquity. These were distinct from the Ulthyriakyiai Phuryiai tradition. Much of this older symbolic heritage was lost during a historical tragedy associated with **Isindor**. The exact chronology and circumstances of that loss have not yet been fully established, and it should not automatically be equated with the Great Elven Tragedy of 18,247 BC.
+
+Some glyphs and fragments survived. Over time, selected surviving forms were modified and adapted into more readable alphabetic letters, contributing to the visual ancestry of modern **Aphyriakar**. Their transformation was not a simple preservation of the original symbolic writing: the surviving forms took on new alphabetic functions, while much of the original symbolic vocabulary, conventions, and technical knowledge was lost.
+
+This loss helps explain why modern Aphyriakar can preserve visual traces of older Kulsirakyil and Sulmakaraik glyphs without providing direct access to the full ancient scripts or to every system that once used them. It also provides important historical context for the difficulties encountered when restoring and communicating with their ancient automated guardians (see Section 9.5).
 
 ## 3. The three ancestral symbolic traditions
 
@@ -222,6 +234,21 @@ Ancient Ulthyriakyiai machines use native symbolic programming languages and ins
 Modern programmers generally use newer alphabetic-standard languages for new software and infrastructure. A smaller specialist community studies and maintains the ancient symbolic codebases. Compatibility or translation interfaces may allow modern software to communicate with legacy machinery, while some systems may still require direct symbolic interaction.
 
 The legacy code may be mature, tested, and operationally important even when it is difficult to modify, poorly documented, or impractical to replace. Its age does not by itself make it primitive.
+
+### 9.5 Ancient guardian networks and Ulthyriakyiai mainframes
+
+The ancient automated guardians of Kulsirakyil and Sulmakaraik proved particularly difficult to pacify and reintegrate. One major reason was the loss of much of the symbolic-script heritage and associated technical knowledge on which their original command structures, interfaces, and maintenance practices depended. The survival of the machines did not mean that later generations retained a complete understanding of how to communicate with them. Modern Aphyriakar, despite retaining visual ancestry from selected ancient glyphs, was not a direct substitute for the full symbolic systems and machine protocols that had been lost.
+
+A significant breakthrough came when the surviving **Ulthyriakyiai mainframes** were discovered. These mainframes controlled and maintained the Ulthyriakyiai civilization's own ancient guardian counterpart. Through that counterpart and its still-functioning infrastructure, contact could be established with the remaining Kulsirakyil and Sulmakaraik guardian systems.
+
+The relationship is important to describe precisely:
+
+- The Ulthyriakyiai mainframes directly control their **own** guardian counterpart.
+- That guardian counterpart provides a surviving communication link through which it can interact with the Kulsirakyil and Sulmakaraik guardian systems.
+- The Ulthyriakyiai system is not thereby established as the direct controller of all three civilizations' guardians. It serves as an intermediary and a means of restoring communication and coordination.
+- This connection made it possible to approach the other guardian systems, understand their responses, and work toward their pacification and reintegration.
+
+The discovery was therefore not simply the recovery of a universal shutdown command. It was the rediscovery of a surviving technological relationship: the Ulthyriakyiai guardian network retained a functioning point of contact with its own counterpart, and that counterpart could communicate with the other two ancient systems. The precise protocols, limits of this communication, and the stages of reintegration remain open for further worldbuilding.
 
 ## 10. Established modern sound and spelling notes
 
