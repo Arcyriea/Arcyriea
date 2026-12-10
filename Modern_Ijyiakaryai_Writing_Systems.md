@@ -2,7 +2,7 @@
 
 **Updated reference document — 10 December 2026**
 
-This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the newer design direction for the symbolic tradition. This revision incorporates subsequent decisions about ancestral-language names and pronunciation, the Saaeveyiai adoption of Aphyriakar before the later Merassyilri renaming, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, and digital font implementation. It also retains the established history of the ancient guardian networks and their connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so that proposals are not accidentally treated as canon.
+This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the design direction for the symbolic tradition. This revision incorporates the named cross-script alphabetic adaptation **Aeiryiai**, the refined Niariekyiai visual direction and phonetic-modifier approach, and the distinctions between phonetic and semantic modification. It also retains the established ancestral-language histories and pronunciations, the Saaeveyiai adoption of Aphyriakar before the later Merassyilri renaming, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, digital font implementation, and the ancient guardian networks' connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so proposals are not accidentally treated as canon.
 
 ## 1. Modern Ijyiakaryai: two writing systems
 
@@ -58,7 +58,7 @@ The ancient language names currently associated with the three traditions are:
 
 | Ancestral people / language tradition | Ancient language name | Main writing contribution |
 |---|---|---|
-| Niariekyiais | **Niahagiraiz** | Phonetic signs and multi-component word construction; visual design may use Hiragana as a reference. |
+| Niariekyiais | **Niahagiraiz** | A phonetic alphabet with multi-component word construction; its visual design takes selected calligraphic qualities from Hiragana as inspiration. |
 | Hayakiyiais | **Haein Yaeig Kyi** | Single-character words and meaning-bearing symbols; its basic inventory may use common elementary Chinese characters as a reference for coverage and distribution. |
 | Saaeveyiai (later Merassyilris) | **Maieve`Saayi** | Its own phonetic letter tradition, syllable-block construction, semantic compounds, and inherited modifier conventions. |
 
@@ -68,22 +68,27 @@ The Merassyilri ancestral-language name **Maieve`Saayi** intentionally replaces 
 
 The Hayakiyiai ancestral-language name **Haein Yaeig Kyi** consists of three words. Each word is spoken as a single-toned unit; the specific tone values or pitch contours have not yet been assigned. This description does not imply a set of multiple tone categories for each word.
 
-### 3.1 Niariekyiai: phonetic signs and assembled words
+### 3.1 Niariekyiai: phonetic alphabet, visual direction, and vowel modifiers
 
-**Current design direction:** use Japanese Hiragana as a visual and structural reference when designing Niariekyiai's written signs.
+Niariekyiai's ancestral writing tradition is being developed as a **phonetic alphabet**. Japanese Hiragana is a visual inspiration, not a model that dictates the script's structural unit or phonology. This distinction matters because **Hiragana is a cursive syllabary, not an alphabet**: its signs generally represent moraic sound units rather than independently arranged consonant and vowel letters. [Unicode's description of Hiragana](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/) identifies it as a cursive syllabary.
 
-A technical distinction matters here: **Hiragana is a syllabary, not an alphabet**. Each basic kana represents a moraic sound unit rather than a consonant or vowel letter that can always be separated into independent pieces. It is therefore best described as a model for the shape and behavior of Niariekyiai phonetic signs, unless the Niariekyiai inventory is later defined to work differently. [Unicode's description of Hiragana](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-18/) identifies it as a cursive syllabary.
+**Visual direction:** Niariekyiai may draw on Hiragana's flowing curves, rounded turns, compact proportions, organic balance, and sense of natural calligraphic movement. The resulting signs should nevertheless have their own recognizable silhouettes, stroke paths, proportions, and internal construction. Hiragana is an inspiration for the visual character of the script, not a source from which its individual glyphs should be copied.
 
-The design problem identified so far is that a purely phonetic sign system can record pronunciation but does not, by itself, distinguish meanings. Niariekyiai's role in the eventual unified system is therefore not to carry every semantic distinction alone. Its multi-component constructions can coexist with Hayakiyiai's meaning-bearing symbols:
+**Foundational vowels and phonetic extensions:** the current working foundation uses five base vowel letters, represented in Latin discussion as **A, I, U, E, O**. The design discussion has also identified **V, Q, Y, and L** as possible additions to the phonetic inventory, motivated by sound distinctions or combinations that the Japanese reference inventory does not routinely represent in the same way. These are working inventory directions, not finalized IPA assignments: the precise sound values and letter-series behavior of these additions remain to be specified, particularly the intended value of Q.
 
-- Niariekyiai-style signs can represent pronunciation or phonetic components.
+Rather than adding a separate base vowel letter for every additional vowel quality, the preferred direction is to use **phonetic modifiers attached to the five existing vowel letters**. A base vowel would retain its identity while a modifier changes its pronunciation or articulation, allowing the script to represent a wider vowel range without continually expanding its foundational vowel set. Possible articulatory dimensions to investigate include rounding, vowel height, or centralization, but no particular modifier shapes, sound outcomes, or combination rules have been finalized. The Latin vowel labels are explanatory transliterations; they do not determine the appearance of the eventual Niariekyiai glyphs.
+
+These phonetic vowel modifiers must be distinguished from the semantic-modifier experiment discussed below. Phonetic modifiers can be useful within Niariekyiai because they refine how a vowel is pronounced. However, the earlier attempt to apply **semantic** modifiers to Niariekyiai's alphabet produced only limited benefits: phonetic letters represent sounds rather than complete meanings, so semantic marking on those letters cannot do the same work that it can on Hayakiyiai's meaning-bearing characters. The usefulness of phonetic modification therefore does not contradict the limited usefulness of semantic modification on a sound-based alphabet.
+
+Niariekyiai's phonetic writing can record pronunciation and assemble multi-component words, but it does not, by itself, distinguish every difference in meaning. Its role in the unified system is therefore complementary to Hayakiyiai's meaning-bearing symbols:
+
+- Niariekyiai signs represent pronunciation and phonetic components.
 - Multiple signs can be assembled into longer written words.
+- Phonetic modifiers can refine the pronunciation represented by a base vowel.
 - Hayakiyiai symbols can be incorporated where a compact meaning-bearing character is useful.
 - The combination can distinguish words that would otherwise look alike if written only phonetically.
 
-The exact unit represented by each Niariekyiai sign—mora, syllable, phoneme, or another unit—has not yet been finalized. Hiragana is a reference, not a requirement to reproduce Japanese phonology or Japanese spelling rules.
-
-Niariekyiai also experimented with applying a semantic-modifier approach to its own Hiragana-inspired phonetic signs. This produced only limited benefits: a sound-based sign does not inherently carry a complete meaning for a modifier to refine. The same general approach proved more useful when applied to Hayakiyiai's meaning-bearing characters.
+The exact phonetic inventory, IPA values, glyph designs, and rules for combining letters and modifiers remain under development. The script should not reproduce Japanese phonology or Japanese spelling conventions merely because Hiragana informs its visual style.
 
 ### 3.2 Hayakiyiai: single-character words and semantic symbols
 
@@ -141,7 +146,7 @@ The term “single-character word” describes a written form that can stand for
 - Niariekyiai contributed multi-component word constructions to both Merassyilri and Hayakiyiai.
 - Its constructions could incorporate Hayakiyiai's ancient symbols when those symbols simplified the spelling.
 - Niariekyiai's influence later helped make Hayakiyiai's writing more economical.
-- A modifier experiment applied to Niariekyiai's Hiragana-inspired phonetic signs produced only limited benefits. Modifier-based distinctions proved more useful when applied to Hayakiyiai's meaning-bearing semantic characters, where the written units already carried meanings that could be refined.
+- Applying semantic modifiers to Niariekyiai's phonetic alphabet produced only limited benefits because its letters primarily represent sounds rather than meanings. This does not rule out phonetic modifiers: the current Niariekyiai design direction uses modifiers to change or refine the pronunciation of the five foundational vowels, while Hayakiyiai's semantic characters remain the more effective place for semantic modification.
 
 ### 4.3 Merassyilri's influence on the other two
 
@@ -181,7 +186,7 @@ A useful working model is that different written units can serve different purpo
 | Component type | Main role |
 |---|---|
 | Hayakiyiai-derived semantic character | Represents a word, concept, or meaningful root. |
-| Niariekyiai-derived phonetic / assembled sign | Records pronunciation and participates in multi-component word construction. |
+| Niariekyiai-derived phonetic alphabet sign | Represents pronunciation, can use phonetic vowel modifiers, and participates in multi-component word construction. |
 | Merassyilri-derived phonetic component and syllable block | Provides a systematic way to construct and represent spoken syllables. |
 | Merassyilri-derived semantic compound | Combines two semantic components with a position-sensitive modifier; moving the modifier changes the resulting meaning. |
 | Hayakiyiai semantic modifier | Occupies one of four corners around a meaning-bearing word or character, with one corner position used per word under the normal convention. |
@@ -213,9 +218,9 @@ This is a writing convention, not a separate language.
 The two modern writing systems have an asymmetrical relationship when representing one another's vocabulary:
 
 - The shared alphabetic system can readily spell Ulthyriakyiai names and words using its existing letters and conventions.
-- The Ulthyriakyiai symbolic system requires an additional alphabetic or alphabet-like adaptation to represent Kisarakyil and Sakigaraik names and words directly.
+- The Ulthyriakyiai symbolic system uses an additional alphabetic adaptation called **Aeiryiai** to represent Kisarakyil and Sakigaraik names and vocabulary directly within the symbolic writing environment.
 
-This additional alphabetic adaptation would be a companion tool within the broader symbolic writing environment, not a replacement for the symbolic script. Its exact design, name, and status are not yet established.
+**Aeiryiai** is a companion alphabetic tool within the broader Phuryiai environment, not a replacement for the symbolic script. Its purpose and name are established; its exact letter inventory, glyph forms, spelling conventions, and relationship to the source languages' orthographies remain to be designed. The name Aeiryiai should not be confused with Aphyriakar, the shared modern alphabetic family used by Kisarakyil, Sakigaraik, and Ulthyriakyiai.
 
 ### 7.1 Digital encoding and font implementation notes
 
@@ -308,11 +313,12 @@ The discovery was therefore not simply the recovery of a universal shutdown comm
 
 ## 10. Sound and pronunciation notes
 
-### 10.1 Ancestral language names
+### 10.1 Ancestral language and people names
 
 - **Maieve`Saayi** is pronounced **Mai-eve`Saa-yi**. Preserve the backtick in the written name and pronunciation guide.
 - **Haein Yaeig Kyi** has a three-word structure. Each word is spoken in a single tone; the precise tone values or contours are not yet specified.
-- No pronunciation for **Niahagiraiz** has been finalized in the current notes.
+- **Saaeveyiai**, the former name of the people later known as the Merassyilri, is syllabified as **`Saa•eve•yi•ai`**. This is the supplied syllable division of the people-name, not the name of their ancestral language.
+- **Niahagiraiz** is syllabified as **Nia**`•`**ha**`•`**gi**`•`**rai\~z**. This preserves the supplied segmentation and its final `~z` notation; no separate phonetic interpretation of that marker has been specified.
 
 These are ancestral-language details and should not automatically be used to infer the pronunciation of modern Ijyiakaryai or the other ancestral languages.
 
@@ -346,17 +352,18 @@ The exact analysis of recurring `ky` sequences remains undecided. The division `
 
 The following questions remain open and should not be treated as finalized canon until explicitly decided:
 
-1. **Niariekyiai sign unit:** Will each Hiragana-inspired sign represent a mora-like unit, a syllable, a phoneme, or another unit?
-2. **Niariekyiai visual design:** Which elements of Hiragana's visual style should be used as inspiration, and how much should the resulting signs differ?
-3. **Hayakiyiai base inventory:** Which common or elementary Chinese character list, frequency range, or distribution should guide the initial semantic inventory?
-4. **Hayakiyiai glyph design:** How much should the forms be simplified or redesigned rather than copied directly?
-5. **Merassyilri semantic modifiers:** What is the full inventory of semantic modifiers, and what exact meanings are assigned to each available placement?
-6. **Merassyilri phonetic/semantic interaction:** How do the phonetic syllable-block tradition and the two-component-plus-modifier semantic construction interact in different word types?
-7. **Smaller backtick on an individual component:** The group-level form is established, but the exact attachment and visual placement rule for a modifier applied to a single component still needs definition.
-8. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
-9. **Cross-script alphabet:** What is the name and exact design of the alphabetic adaptation used to represent Kisarakyil and Sakigaraik vocabulary in the symbolic writing environment?
-10. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
-11. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
+1. **Niariekyiai phonetic inventory:** What are the exact IPA values and full letter-series rules for the foundational vowels and the contemplated V, Q, Y, and L additions?
+2. **Niariekyiai vowel modifiers:** Which additional vowel qualities will be represented by modifiers, what articulatory changes will each modifier indicate, and can more than one modifier apply to a base vowel?
+3. **Niariekyiai glyph design:** What are the exact glyph forms, stroke order, proportions, and visual construction rules for the Hiragana-inspired but independently designed alphabet?
+4. **Hayakiyiai base inventory:** Which common or elementary Chinese character list, frequency range, or distribution should guide the initial semantic inventory?
+5. **Hayakiyiai glyph design:** How much should the forms be simplified or redesigned rather than copied directly?
+6. **Merassyilri semantic modifiers:** What is the full inventory of semantic modifiers, and what exact meanings are assigned to each available placement?
+7. **Merassyilri phonetic/semantic interaction:** How do the phonetic syllable-block tradition and the two-component-plus-modifier semantic construction interact in different word types?
+8. **Smaller backtick on an individual component:** The group-level form is established, but the exact attachment and visual placement rule for a modifier applied to a single component still needs definition.
+9. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
+10. **Aeiryiai alphabet design:** What exact letter inventory, glyph forms, spelling conventions, and cross-script rules will Aeiryiai use when representing Kisarakyil and Sakigaraik vocabulary?
+11. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
+12. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
 
 ## 12. Core design principles
 
@@ -364,7 +371,7 @@ The following questions remain open and should not be treated as finalized canon
 - Treat the three Ulthyriakyiai ancestral traditions as complete traditions in their own right, not merely as collections of borrowed symbols.
 - Let semantic characters, phonetic signs, and syllable blocks coexist because they serve different purposes.
 - Do not require every word to follow one construction pattern.
-- Use the Japanese and Chinese writing systems as references for particular design problems, not as templates that must be copied wholesale.
+- Use the Japanese and Chinese writing systems as references for particular design problems, not as templates that must be copied wholesale. In particular, Hiragana informs Niariekyiai's calligraphic visual qualities, while Niariekyiai remains a phonetic alphabet with its own construction rules.
 - Keep the alphabetic and symbolic systems fully usable in modern life, with different strengths and historical roles.
 - Separate confirmed decisions from plausible explanations and untested proposals.
 
