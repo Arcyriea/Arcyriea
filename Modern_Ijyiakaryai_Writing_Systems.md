@@ -2,9 +2,7 @@
 
 **Updated reference document — 10 December 2026**
 
-This revision also records the relationship between the ancient guardian networks and the surviving Ulthyriakyiai mainframes.
-
-This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the newer design direction for the symbolic tradition. It distinguishes established decisions from working ideas and unresolved design questions so that proposals are not accidentally treated as canon.
+This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the newer design direction for the symbolic tradition. This revision incorporates subsequent decisions about ancestral-language names and pronunciation, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, and digital font implementation. It also retains the established history of the ancient guardian networks and their connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so that proposals are not accidentally treated as canon.
 
 ## 1. Modern Ijyiakaryai: two writing systems
 
@@ -14,6 +12,14 @@ Modern Ijyiakaryai uses two writing systems concurrently:
 2. **Symbolic writing** — inherited from the Niariekyiai, Hayakiyiai, and Merassyilri traditions, which were synthesized through Ulthyriakyiai. It is less common in everyday use but remains fully functional and legally recognized. Complete texts may be written entirely in Symbolic, and the two systems may also be mixed within one text.
 
 The two systems preserve different aspects of Ijyiakaryai history. Alphabetic writing has comparatively strong continuity with its ancestral form. Symbolic writing preserves recognizable ancestral shapes and components, but their uses and conventions have been substantially adapted.
+
+The modern alphabetic family is **Aphyriakar**, with three recognized cultural variants:
+
+- **Kulsirakyil Aphyriakar**
+- **Sulmakaraik Aphyriakar**
+- **Ulthyriakyiai Aphyriakar**
+
+These variants retain a shared alphabetic ancestry while reflecting the distinct histories and conventions of their respective cultures. The unified native symbolic tradition is known as the **Phuryiai Scripts** (or **Phuryiai**), developed through Ulthyriakyiai.
 
 ## 2. The two ancestral writing branches
 
@@ -42,7 +48,7 @@ Kulsirakyil and Sulmakaraik also possessed extensive collections and traditions 
 
 Some glyphs and fragments survived. Over time, selected surviving forms were modified and adapted into more readable alphabetic letters, contributing to the visual ancestry of modern **Aphyriakar**. Their transformation was not a simple preservation of the original symbolic writing: the surviving forms took on new alphabetic functions, while much of the original symbolic vocabulary, conventions, and technical knowledge was lost.
 
-This loss helps explain why modern Aphyriakar can preserve visual traces of older Kulsirakyil and Sulmakaraik glyphs without providing direct access to the full ancient scripts or to every system that once used them. It also provides important historical context for the difficulties encountered when restoring and communicating with their ancient automated guardians (see Section 9.5).
+This loss helps explain why modern Aphyriakar can preserve visual traces of older Kulsirakyil and Sulmakaraik glyphs without providing direct access to the full ancient scripts or to every system that once used them. It also provides important historical context for the difficulties encountered when restoring and communicating with their ancient automated guardians (see Section 9.6).
 
 ## 3. The three ancestral symbolic traditions
 
@@ -51,10 +57,12 @@ The ancient language names currently associated with the three traditions are:
 | Ancestral people / language tradition | Ancient language name | Main writing contribution |
 |---|---|---|
 | Niariekyiais | **Niahagiraiz** | Phonetic signs and multi-component word construction; visual design may use Hiragana as a reference. |
-| Hayakiyiais | **Haeon Kaeen** | Single-character words and meaning-bearing symbols; its basic inventory may use common elementary Chinese characters as a reference for coverage and distribution. |
-| Merassyilris | **Maene`Saayi** (earlier recorded spelling; see note below) | Its own phonetic letter tradition, syllable-block construction, and inherited modifier conventions. |
+| Hayakiyiais | **Haein Yaeig Kyi** | Single-character words and meaning-bearing symbols; its basic inventory may use common elementary Chinese characters as a reference for coverage and distribution. |
+| Merassyilris | **Maieve`Saayi** | Its own phonetic letter tradition, syllable-block construction, semantic compounds, and inherited modifier conventions. |
 
-**Name-spelling note:** a later message used **Maieve`Saayi** when referring to the Merassyilri tradition. It is not yet clear whether this is a correction, a revised name, or a separate form. Both spellings are retained here as an unresolved naming issue; do not silently replace one with the other until settled.
+The Merassyilri ancestral-language name **Maieve`Saayi** intentionally replaces the earlier recorded form **Maene`Saayi**. It is a deliberate updated name, not a typographical correction to be treated as optional. Its supplied pronunciation is **Mai-eve`Saa-yi**.
+
+The Hayakiyiai ancestral-language name **Haein Yaeig Kyi** consists of three words. Each word is spoken as a single-toned unit; the specific tone values or pitch contours have not yet been assigned. This description does not imply a set of multiple tone categories for each word.
 
 ### 3.1 Niariekyiai: phonetic signs and assembled words
 
@@ -70,6 +78,8 @@ The design problem identified so far is that a purely phonetic sign system can r
 - The combination can distinguish words that would otherwise look alike if written only phonetically.
 
 The exact unit represented by each Niariekyiai sign—mora, syllable, phoneme, or another unit—has not yet been finalized. Hiragana is a reference, not a requirement to reproduce Japanese phonology or Japanese spelling rules.
+
+Niariekyiai also experimented with applying a semantic-modifier approach to its own Hiragana-inspired phonetic signs. This produced only limited benefits: a sound-based sign does not inherently carry a complete meaning for a modifier to refine. The same general approach proved more useful when applied to Hayakiyiai's meaning-bearing characters.
 
 ### 3.2 Hayakiyiai: single-character words and semantic symbols
 
@@ -88,21 +98,26 @@ Chinese character formation includes more than repetition. Repeated components a
 
 The user has also established that ancient Hayakiyiai writing was once more elaborate than necessary. After contact with Merassyilri and then Niariekyiai, its character construction became progressively simpler. Older complex forms may remain in historical or ceremonial records, while later forms use more economical construction.
 
-### 3.3 Merassyilri: its own phonetic letters, blocks, and modifiers
+**Hayakiyiai semantic-modifier placement:** a semantic modifier may occupy one of four corners around a word or meaning-bearing character: upper-left (UL), upper-right (UR), lower-left (LL), or lower-right (LR). Under the normal convention, only **one corner position** is used for a given word. The selected position contributes to the modified meaning; stacking several corner modifiers on one word is not the ordinary construction.
 
-Merassyilri must have had a complete writing tradition before meeting Niariekyiai and Hayakiyiai. Its script should not be treated merely as a collection of features borrowed by the later unified system.
+### 3.3 Merassyilri: phonetic blocks, semantic compounds, and modifiers
 
-Its ancestral writing tradition has a phonetic foundation:
+Merassyilri had a complete writing tradition before meeting Niariekyiai and Hayakiyiai. Its script should not be treated merely as a collection of features borrowed by the later unified system.
 
-- It has its own inventory of letters or phonetic components.
-- Those components are arranged into syllable blocks, with a broad structural inspiration from Hangul.
-- The blocks combine to form words.
-- Its letter forms and block rules should have a visual identity distinct from both Niariekyiai and Hayakiyiai.
-- It has its own modifier conventions, including the backtick-derived marks described in Section 5.
+One part of its ancestral writing tradition has a phonetic foundation:
 
-Merassyilri's contribution to the unified system is therefore not redundant. Its phonetic components provide a systematic way to write pronunciation, while Hayakiyiai provides meaning-bearing single-character words and Niariekyiai provides its own multi-component construction tradition.
+- It has its own inventory of phonetic letters or components.
+- Those components can be arranged into syllable blocks, with a broad structural inspiration from Hangul.
+- The blocks provide a systematic way to represent spoken forms.
+- Its letter forms and block rules have a visual identity distinct from both Niariekyiai and Hayakiyiai.
 
-Merassyilri's modifiers may also have helped Hayakiyiai simplify its older, more repetitive character construction. The broad idea is that a modifier can alter or extend an existing character's interpretation, reducing the need to create a new glyph or repeat a base component in every case. The exact semantic-modifier glyph and its rules remain to be designed. This proposed semantic role must not be confused with the already established reading-modifier function of the smaller backtick.
+Merassyilri also has an established **semantic word-construction pattern**. Most Merassyilri words are formed by combining **two semantic components** and adding a **modifier** that changes the resulting meaning. The modifier's position can vary according to the intended meaning. Moving the modifier to a different position changes the meaning even when the same two semantic components and the same modifier are used.
+
+This semantic compound pattern must not be conflated with Merassyilri's phonetic letters and syllable blocks. They are distinct aspects of its writing tradition; the exact way they interact within every word type remains to be specified.
+
+Merassyilri's semantic modifier approach may also have helped Hayakiyiai simplify its older, more repetitive character construction. One possible benefit is reducing the need to duplicate a base component repeatedly to express a related or expanded meaning. This is a design rationale under consideration; the complete inventory and exact semantics of Merassyilri's modifiers remain to be developed.
+
+Merassyilri's semantic modifiers are distinct from the smaller backtick reading modifier. The latter changes how written material is read, while semantic modifiers change the meaning produced by the component arrangement.
 
 ## 4. How the three traditions influenced one another
 
@@ -117,15 +132,16 @@ The term “single-character word” describes a written form that can stand for
 
 ### 4.2 Niariekyiai's influence on the other two
 
-- Niariekyiai contributed multi-component word constructions.
+- Niariekyiai contributed multi-component word constructions to both Merassyilri and Hayakiyiai.
 - Its constructions could incorporate Hayakiyiai's ancient symbols when those symbols simplified the spelling.
 - Niariekyiai's influence later helped make Hayakiyiai's writing more economical.
+- A modifier experiment applied to Niariekyiai's Hiragana-inspired phonetic signs produced only limited benefits. Modifier-based distinctions proved more useful when applied to Hayakiyiai's meaning-bearing semantic characters, where the written units already carried meanings that could be refined.
 
 ### 4.3 Merassyilri's influence on the other two
 
-- Merassyilri brought its own phonetic letters, syllable-block construction, and modifier conventions.
+- Merassyilri brought its own phonetic letters and syllable-block construction, as well as a semantic word pattern built from two semantic components plus a position-sensitive modifier.
 - Its component-based approach helped simplify Hayakiyiai's older, more elaborate character construction.
-- Its modifier approach may have offered alternatives to repeatedly duplicating a base symbol to express related or intensified meanings. The exact rules are not finalized.
+- Its semantic-modifier approach may have offered alternatives to repeatedly duplicating a base symbol to express related or intensified meanings. The complete modifier inventory and the precise meaning of each placement remain under development.
 
 ### 4.4 Mutual intelligibility before unification
 
@@ -161,15 +177,19 @@ A useful working model is that different written units can serve different purpo
 | Hayakiyiai-derived semantic character | Represents a word, concept, or meaningful root. |
 | Niariekyiai-derived phonetic / assembled sign | Records pronunciation and participates in multi-component word construction. |
 | Merassyilri-derived phonetic component and syllable block | Provides a systematic way to construct and represent spoken syllables. |
-| Inherited modifier | Changes a reading or, if a separate semantic modifier is established, changes or extends meaning. |
+| Merassyilri-derived semantic compound | Combines two semantic components with a position-sensitive modifier; moving the modifier changes the resulting meaning. |
+| Hayakiyiai semantic modifier | Occupies one of four corners around a meaning-bearing word or character, with one corner position used per word under the normal convention. |
+| Smaller backtick reading modifier | Changes how an individual component or an entire written group is read; its group-level form is placed below the writing. |
 
 A word does not have to use every component type. Some words may be represented by one meaning-bearing character; others may use multiple phonetic components; still others may mix semantic characters and phonetic signs. The system should not force every word into one spelling pattern.
 
-### 6.1 Simplification and historical layers
+### 6.1 Simplification, historical layers, and readability
 
-The symbolic tradition preserves ancestral shapes but adapts their functions. Ancient documents may therefore look familiar in their component shapes while remaining difficult for modern readers to interpret because vocabulary, grammar, and writing conventions have changed.
+The symbolic tradition preserves ancestral shapes but adapts their functions. Ancient documents may therefore look familiar in their component shapes even when vocabulary, grammar, and writing conventions have changed.
 
 Ancient Hayakiyiai forms may be more elaborate than their later simplified descendants. Historical, ceremonial, or specialist writing may preserve older forms alongside modern conventions.
+
+The current working estimate is that **slightly more than half of ancient symbolic spellings remain readable to modern users without specialist training**. This is an estimate about the continued readability of the spellings, not a guarantee that every reader will understand archaic vocabulary, historical context, rare forms, or technical terminology.
 
 ### 6.2 Borrowed vocabulary from the alphabetic tradition
 
@@ -190,6 +210,28 @@ The two modern writing systems have an asymmetrical relationship when representi
 - The Ulthyriakyiai symbolic system requires an additional alphabetic or alphabet-like adaptation to represent Kisarakyil and Sakigaraik names and words directly.
 
 This additional alphabetic adaptation would be a companion tool within the broader symbolic writing environment, not a replacement for the symbolic script. Its exact design, name, and status are not yet established.
+
+### 7.1 Digital encoding and font implementation notes
+
+A custom digital font is a possible way to make Phuryiai readable and writable on modern computers. The following notes record the technical direction discussed so far; they do **not** mean that a final code-point allocation or font has already been created.
+
+Unicode provides three Private Use Areas (PUAs) that can be assigned by a private project:
+
+- Basic Multilingual Plane PUA: `U+E000–U+F8FF` (6,400 code points).
+- Supplementary Private Use Area-A: `U+F0000–U+FFFFD` (65,534 code points).
+- Supplementary Private Use Area-B: `U+100000–U+10FFFD` (65,534 code points).
+
+Together these provide 137,468 private-use code points. They are not a pre-defined Phuryiai character block: the project would need to maintain its own stable character registry and assign code points to glyphs. The BMP PUA was discussed as a practical starting point, but no range assignment has been finalized.
+
+A proposed design workflow is:
+
+1. Draw and maintain master glyph artwork as vector SVGs in **Inkscape**.
+2. Import the SVG outlines into **FontForge**, assign the relevant private-use code points, and build/export a TTF or OTF font.
+3. Use **BabelMap** to inspect Unicode blocks and private-use code points and to copy/test assigned characters. BabelMap is a character-map utility, not a glyph editor.
+
+The SVG artwork should remain the editable source of truth, while the font is the compiled delivery format. A versioned registry should record each assigned code point, character identity, glyph source, and any relevant usage or shaping notes. Documents relying on private-use characters will need the matching font installed or embedded to display consistently; another font may map the same private-use code point differently.
+
+The font and code-point map control character identity and visual rendering, not the language's grammar, pronunciation, or semantic rules. Those remain part of the Phuryiai language and orthography specification. OpenType substitutions and positioning may support complex visual assembly, but they do not by themselves define the linguistic rules.
 
 ## 8. Spoken-language evolution and script continuity
 
@@ -237,7 +279,13 @@ Modern programmers generally use newer alphabetic-standard languages for new sof
 
 The legacy code may be mature, tested, and operationally important even when it is difficult to modify, poorly documented, or impractical to replace. Its age does not by itself make it primitive.
 
-### 9.5 Ancient guardian networks and Ulthyriakyiai mainframes
+### 9.5 Security and accessibility
+
+In the setting, the symbolic writing tradition is substantially more amenable to encryption and secure use than Aphyriakar. This advantage comes with a significant accessibility trade-off: Phuryiai is less immediately accessible to the general population and requires greater familiarity with its symbolic conventions. Its specialist value and its reduced everyday accessibility are two sides of the same design choice.
+
+This security distinction should not be reduced to the idea that unfamiliar glyphs are automatically secure. The specific encryption methods, authentication mechanisms, and technical protections remain separate design questions.
+
+### 9.6 Ancient guardian networks and Ulthyriakyiai mainframes
 
 The ancient automated guardians of Kulsirakyil and Sulmakaraik proved particularly difficult to pacify and reintegrate. One major reason was the loss of much of the symbolic-script heritage and associated technical knowledge on which their original command structures, interfaces, and maintenance practices depended. The survival of the machines did not mean that later generations retained a complete understanding of how to communicate with them. Modern Aphyriakar, despite retaining visual ancestry from selected ancient glyphs, was not a direct substitute for the full symbolic systems and machine protocols that had been lost.
 
@@ -252,7 +300,17 @@ The relationship is important to describe precisely:
 
 The discovery was therefore not simply the recovery of a universal shutdown command. It was the rediscovery of a surviving technological relationship: the Ulthyriakyiai guardian network retained a functioning point of contact with its own counterpart, and that counterpart could communicate with the other two ancient systems. The precise protocols, limits of this communication, and the stages of reintegration remain open for further worldbuilding.
 
-## 10. Established modern sound and spelling notes
+## 10. Sound and pronunciation notes
+
+### 10.1 Ancestral language names
+
+- **Maieve`Saayi** is pronounced **Mai-eve`Saa-yi**. Preserve the backtick in the written name and pronunciation guide.
+- **Haein Yaeig Kyi** has a three-word structure. Each word is spoken in a single tone; the precise tone values or contours are not yet specified.
+- No pronunciation for **Niahagiraiz** has been finalized in the current notes.
+
+These are ancestral-language details and should not automatically be used to infer the pronunciation of modern Ijyiakaryai or the other ancestral languages.
+
+### 10.2 Modern Ijyiakaryai sound and spelling
 
 The following conventions have been specified for modern Ijyiakaryai romanized spellings:
 
@@ -280,18 +338,19 @@ The exact analysis of recurring `ky` sequences remains undecided. The division `
 
 ## 11. Design decisions still open
 
-The following questions should remain open until explicitly decided:
+The following questions remain open and should not be treated as finalized canon until explicitly decided:
 
-1. **Merassyilri language-name spelling:** Is the later form ``Maieve`Saayi`` a correction of ``Maene`Saayi``, a separate form, or a temporary spelling?
-2. **Niariekyiai sign unit:** Will each Hiragana-inspired sign represent a mora-like unit, a syllable, a phoneme, or another unit?
-3. **Niariekyiai visual design:** Which elements of Hiragana's visual style should be used as inspiration, and how much should the resulting signs differ?
-4. **Hayakiyiai base inventory:** Which common or elementary Chinese character list, frequency range, or distribution should guide the initial semantic inventory?
-5. **Hayakiyiai glyph design:** How much should the forms be simplified or redesigned rather than copied directly?
-6. **Merassyilri modifier system:** What is the full set of its original modifiers, and which modify sounds, readings, syllables, or meanings?
-7. **Semantic modification:** What is the full design and rule set for any semantic modifier distinct from the smaller backtick reading modifier?
+1. **Niariekyiai sign unit:** Will each Hiragana-inspired sign represent a mora-like unit, a syllable, a phoneme, or another unit?
+2. **Niariekyiai visual design:** Which elements of Hiragana's visual style should be used as inspiration, and how much should the resulting signs differ?
+3. **Hayakiyiai base inventory:** Which common or elementary Chinese character list, frequency range, or distribution should guide the initial semantic inventory?
+4. **Hayakiyiai glyph design:** How much should the forms be simplified or redesigned rather than copied directly?
+5. **Merassyilri semantic modifiers:** What is the full inventory of semantic modifiers, and what exact meanings are assigned to each available placement?
+6. **Merassyilri phonetic/semantic interaction:** How do the phonetic syllable-block tradition and the two-component-plus-modifier semantic construction interact in different word types?
+7. **Smaller backtick on an individual component:** The group-level form is established, but the exact attachment and visual placement rule for a modifier applied to a single component still needs definition.
 8. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
 9. **Cross-script alphabet:** What is the name and exact design of the alphabetic adaptation used to represent Kisarakyil and Sakigaraik vocabulary in the symbolic writing environment?
-10. **Historical readability:** How much of the ancient symbolic spelling remains readable to modern users without specialist training?
+10. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
+11. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
 
 ## 12. Core design principles
 
