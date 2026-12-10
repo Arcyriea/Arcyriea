@@ -2,7 +2,7 @@
 
 **Updated reference document — 10 December 2026**
 
-This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the newer design direction for the symbolic tradition. This revision incorporates subsequent decisions about ancestral-language names and pronunciation, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, and digital font implementation. It also retains the established history of the ancient guardian networks and their connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so that proposals are not accidentally treated as canon.
+This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the newer design direction for the symbolic tradition. This revision incorporates subsequent decisions about ancestral-language names and pronunciation, the Saaeveyiai adoption of Aphyriakar before the later Merassyilri renaming, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, and digital font implementation. It also retains the established history of the ancient guardian networks and their connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so that proposals are not accidentally treated as canon.
 
 ## 1. Modern Ijyiakaryai: two writing systems
 
@@ -20,6 +20,8 @@ The modern alphabetic family is **Aphyriakar**, with three recognized cultural v
 - **Ulthyriakyiai Aphyriakar**
 
 These variants retain a shared alphabetic ancestry while reflecting the distinct histories and conventions of their respective cultures. The unified native symbolic tradition is known as the **Phuryiai Scripts** (or **Phuryiai**), developed through Ulthyriakyiai.
+
+**Historical Aphyriakar adoption by the Saaeveyiai:** The people later known as the **Merassyilri** were formerly called the **Saaeveyiai**. While still known as the Saaeveyiai, they adopted Aphyriakar. Only afterward did they change their name to **Merassyilri**. The later Merassyilri name also reflects a dynasty bearing the same name. Thus, the Aphyriakar adoption belongs to the Saaeveyiai period of their history, before the people took the Merassyilri name.
 
 ## 2. The two ancestral writing branches
 
@@ -58,9 +60,11 @@ The ancient language names currently associated with the three traditions are:
 |---|---|---|
 | Niariekyiais | **Niahagiraiz** | Phonetic signs and multi-component word construction; visual design may use Hiragana as a reference. |
 | Hayakiyiais | **Haein Yaeig Kyi** | Single-character words and meaning-bearing symbols; its basic inventory may use common elementary Chinese characters as a reference for coverage and distribution. |
-| Merassyilris | **Maieve`Saayi** | Its own phonetic letter tradition, syllable-block construction, semantic compounds, and inherited modifier conventions. |
+| Saaeveyiai (later Merassyilris) | **Maieve`Saayi** | Its own phonetic letter tradition, syllable-block construction, semantic compounds, and inherited modifier conventions. |
 
 The Merassyilri ancestral-language name **Maieve`Saayi** intentionally replaces the earlier recorded form **Maene`Saayi**. It is a deliberate updated name, not a typographical correction to be treated as optional. Its supplied pronunciation is **Mai-eve`Saa-yi**.
+
+**Saaeveyiai** is the former name of the people, not the name of their ancestral language. Their later collective name, **Merassyilri**, followed their adoption of Aphyriakar and also reflects the dynasty of the same name.
 
 The Hayakiyiai ancestral-language name **Haein Yaeig Kyi** consists of three words. Each word is spoken as a single-toned unit; the specific tone values or pitch contours have not yet been assigned. This description does not imply a set of multiple tone categories for each word.
 
@@ -101,6 +105,8 @@ The user has also established that ancient Hayakiyiai writing was once more elab
 **Hayakiyiai semantic-modifier placement:** a semantic modifier may occupy one of four corners around a word or meaning-bearing character: upper-left (UL), upper-right (UR), lower-left (LL), or lower-right (LR). Under the normal convention, only **one corner position** is used for a given word. The selected position contributes to the modified meaning; stacking several corner modifiers on one word is not the ordinary construction.
 
 ### 3.3 Merassyilri: phonetic blocks, semantic compounds, and modifiers
+
+The people now known as the Merassyilri were formerly the **Saaeveyiai**. They adopted Aphyriakar while still bearing the Saaeveyiai name, then later changed their name to Merassyilri, which also reflects a dynasty of the same name. This alphabetic adoption is a separate part of their history from the development and preservation of their own symbolic and phonetic writing traditions.
 
 Merassyilri had a complete writing tradition before meeting Niariekyiai and Hayakiyiai. Its script should not be treated merely as a collection of features borrowed by the later unified system.
 
