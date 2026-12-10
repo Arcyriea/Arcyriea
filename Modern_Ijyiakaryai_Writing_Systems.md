@@ -1,6 +1,6 @@
 # Modern Ijyiakaryai Writing Systems
 
-**Updated reference document — 9 December 2026**
+**Updated reference document — 10 December 2026**
 
 This revision also records the relationship between the ancient guardian networks and the surviving Ulthyriakyiai mainframes.
 
@@ -144,9 +144,11 @@ Two distinct sizes have been assigned different functions:
 | Larger backtick | Marks the beginning of a sentence. | Sentence-level punctuation. |
 | Smaller backtick | Acts as a reading modifier. | Modifies how written material is read or interpreted. |
 
-The smaller backtick is not yet defined as a semantic modifier. Its precise attachment point is also unresolved: it may modify the preceding character, the following character, or a larger assembled group. That placement rule should be decided separately.
+The smaller backtick is a **reading modifier**, not a semantic modifier. It can apply either to an individual written component or to an entire written group.
 
-The backtick should not be treated as a name/subname separator. Its currently established functions are sentence-start marking and reading modification.
+When it modifies an entire group, it is rendered as a **forward tick** placed before the group. This group-level mark is flipped upside down and positioned **below the sentence line or lines** occupied by the group. Although it appears before the group horizontally, it sits beneath the writing; its scope covers the whole group as one reading-modified unit.
+
+This group-level form must remain distinct from the larger backtick, which marks the beginning of a sentence, and from the semantic modifier systems associated with Hayakiyiai and Merassyilri. The backtick should not be treated as a name/subname separator.
 
 ## 6. The unified Ulthyriakyiai symbolic system
 
@@ -286,11 +288,10 @@ The following questions should remain open until explicitly decided:
 4. **Hayakiyiai base inventory:** Which common or elementary Chinese character list, frequency range, or distribution should guide the initial semantic inventory?
 5. **Hayakiyiai glyph design:** How much should the forms be simplified or redesigned rather than copied directly?
 6. **Merassyilri modifier system:** What is the full set of its original modifiers, and which modify sounds, readings, syllables, or meanings?
-7. **Backtick placement:** Does the smaller backtick attach to the preceding item, following item, or an entire written group?
-8. **Semantic modification:** Is there a separate semantic modifier distinct from the smaller backtick reading modifier? Its function is a working idea, not a finalized rule.
-9. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
-10. **Cross-script alphabet:** What is the name and exact design of the alphabetic adaptation used to represent Kisarakyil and Sakigaraik vocabulary in the symbolic writing environment?
-11. **Historical readability:** How much of the ancient symbolic spelling remains readable to modern users without specialist training?
+7. **Semantic modification:** What is the full design and rule set for any semantic modifier distinct from the smaller backtick reading modifier?
+8. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
+9. **Cross-script alphabet:** What is the name and exact design of the alphabetic adaptation used to represent Kisarakyil and Sakigaraik vocabulary in the symbolic writing environment?
+10. **Historical readability:** How much of the ancient symbolic spelling remains readable to modern users without specialist training?
 
 ## 12. Core design principles
 
