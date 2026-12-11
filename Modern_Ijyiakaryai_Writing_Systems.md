@@ -1,6 +1,6 @@
 # Modern Ijyiakaryai Writing Systems
 
-**Updated reference document — 10 December 2026**
+**Updated reference document — 11 December 2026**
 
 This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the design direction for the symbolic tradition. This revision incorporates the named cross-script alphabetic adaptation **Aeiryiai**, the refined Niariekyiai visual direction and phonetic-modifier approach, and the distinctions between phonetic and semantic modification. It also retains the established ancestral-language histories and pronunciations, the Saaeveyiai adoption of Aphyriakar before the later Merassyilri renaming, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, digital font implementation, and the ancient guardian networks' connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so proposals are not accidentally treated as canon.
 
@@ -22,6 +22,8 @@ The modern alphabetic family is **Aphyriakar**, with three recognized cultural v
 These variants retain a shared alphabetic ancestry while reflecting the distinct histories and conventions of their respective cultures. The unified native symbolic tradition is known as the **Phuryiai Scripts** (or **Phuryiai**), developed through Ulthyriakyiai.
 
 **Historical Aphyriakar adoption by the Saaeveyiai:** The people later known as the **Merassyilri** were formerly called the **Saaeveyiai**. While still known as the Saaeveyiai, they adopted Aphyriakar. Only afterward did they change their name to **Merassyilri**. The later Merassyilri name also reflects a dynasty bearing the same name. Thus, the Aphyriakar adoption belongs to the Saaeveyiai period of their history, before the people took the Merassyilri name.
+
+**Cultural distribution of writing-system use:** The relative use of Aphyriakar and Phuryiai differs among the ancestral communities and their descendants. **Merassyilri** maintain a comparatively balanced use of both writing systems. **Niariekyiai** and **Hayakiyiai** communities make greater use of Phuryiai than Aphyriakar, reflecting their stronger continuity with the native symbolic tradition. **Kulsirakyil** and **Sulmakaraik** communities use Aphyriakar predominantly, with Phuryiai appearing less often, particularly for transliteration when communicating or interacting with descendants of **Ulthyriakyiai**. These are cultural usage tendencies, not exclusive rules: both writing systems remain available, and the relative preference does not prevent an individual or institution from using the other system.
 
 ## 2. The two ancestral writing branches
 
@@ -262,6 +264,16 @@ The written and spoken histories do not have to evolve at the same rate.
 - The speech that developed through and after unification changed so substantially that modern speech may no longer sound recognizably like any one ancient language.
 - Modern Ijyiakaryai can still retain vocabulary, sound patterns, expressions, and other references inherited from those languages.
 
+### 8.3 Cultural preferences in modern script use
+
+The two writing systems coexist across the wider Ijyiakaryai cultural sphere, but their relative popularity is not uniform:
+
+- **Merassyilri:** comparatively balanced use of Phuryiai and Aphyriakar. Neither system is merely ceremonial or an occasional substitute for the other in this community.
+- **Niariekyiai and Hayakiyiai:** stronger preference for Phuryiai than for Aphyriakar. Their cultural and historical writing identity remains more closely associated with the native symbolic tradition.
+- **Kulsirakyil and Sulmakaraik:** predominant use of Aphyriakar. Phuryiai is used to a lesser extent, including for transliteration when interacting with descendants of Ulthyriakyiai. This limited use supports cross-cultural communication without implying that Kulsirakyil or Sulmakaraik communities have broadly shifted to Phuryiai as their everyday writing system.
+
+These patterns describe community-level preferences rather than mandatory restrictions or fixed percentages. The precise method used for Kulsirakyil and Sulmakaraik transliteration inside Phuryiai—native Phuryiai phonetic components, Aeiryiai, or a choice between them—remains to be specified.
+
 This can be described as relatively conservative alphabetic-script continuity on one branch and a more extensively transformed symbolic-script tradition on the other, alongside substantial spoken-language change.
 
 ## 9. Modern roles of the symbolic system
@@ -362,8 +374,9 @@ The following questions remain open and should not be treated as finalized canon
 8. **Smaller backtick on an individual component:** The group-level form is established, but the exact attachment and visual placement rule for a modifier applied to a single component still needs definition.
 9. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
 10. **Aeiryiai alphabet design:** What exact letter inventory, glyph forms, spelling conventions, and cross-script rules will Aeiryiai use when representing Kisarakyil and Sakigaraik vocabulary?
-11. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
-12. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
+11. **Phuryiai transliteration method:** When Kulsirakyil and Sulmakaraik communities use Phuryiai to transliterate their words, names, or vocabulary for interaction with Ulthyriakyiai descendants, will they use native Phuryiai phonetic components, Aeiryiai, or both depending on context?
+12. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
+13. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
 
 ## 12. Core design principles
 
