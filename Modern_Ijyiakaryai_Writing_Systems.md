@@ -40,7 +40,7 @@ The modern alphabetic system therefore has a relatively direct orthographic rela
 
 ### 2.2 Ulthyriakyiai: a synthesis of three writing traditions
 
-Ulthyriakyiai emerged as three distinct ancestral peoples came together into a larger shared civilization. Their ancestral identities are associated with the language names **Niahagiraiz**, **Haein Yaeig Kyi**, and **Maieve`Saayi** (with the supplied pronunciation guide **Mai-eve`Saa-yi**). These names identify the three ancestral traditions; their later successor cultural identities are known as **Niariekyiai**, **Hayakiyiai**, and **Merassyilri**, respectively.
+Ulthyriakyiai emerged as three distinct ancestral peoples came together into a larger shared civilization. Their ancestral identities are associated with the language names **Niahagiraiz**, **Haein Yaeig Kyi**, and **Maieve\`Saayi** (with the supplied pronunciation guide **Mai-eve\`Saa-yi**). These names identify the three ancestral traditions; their later successor cultural identities are known as **Niariekyiai**, **Hayakiyiai**, and **Merassyilri**, respectively.
 
 Their union created a shared Ulthyriakyiai identity without making the three ancestral peoples indistinguishable. The relationship is broadly reminiscent of a multi-national union such as the United Kingdom: distinct peoples participate in a larger shared political and cultural framework while retaining their own historical identities. This is a structural analogy only, not a direct one-to-one comparison with Earth's history or constitutional arrangements.
 
@@ -86,7 +86,7 @@ The ancient language names currently associated with the three traditions are:
 | Hayakiyiais                           | **Haein Yaeig Kyi**   | Single-character words and meaning-bearing symbols; its basic inventory may use common elementary Chinese characters as a reference for coverage and distribution. |
 | Saaeveyiai (later Merassyilris)       | **Maieve\`Saayi**     | Its own phonetic letter tradition, syllable-block construction, semantic compounds, and inherited modifier conventions.                                            |
 
-The Merassyilri ancestral-language name **Maieve`Saayi** intentionally replaces the earlier recorded form **Maene`Saayi**. It is a deliberate updated name, not a typographical correction to be treated as optional. Its supplied pronunciation is **Mai-eve\`Saa-yi**.
+The Merassyilri ancestral-language name **Maieve\`Saayi** intentionally replaces the earlier recorded form **Maene`Saayi**. It is a deliberate updated name, not a typographical correction to be treated as optional. Its supplied pronunciation is **Mai-eve\`Saa-yi**.
 
 **Saaeveyiai** is the former name of the people, not the name of their ancestral language. Their later collective name, **Merassyilri**, followed their adoption of Aphyriakar and also reflects the dynasty of the same name.
 
@@ -357,7 +357,7 @@ The discovery was therefore not simply the recovery of a universal shutdown comm
 
 ### 10.1 Ancestral language and people names
 
-- **Maieve`Saayi** is pronounced **Mai-eve`Saa-yi**. Preserve the backtick in the written name and pronunciation guide.
+- **Maieve\`Saayi** is pronounced **Mai-eve\`Saa-yi**. Preserve the backtick in the written name and pronunciation guide.
 - **Haein Yaeig Kyi** has a three-word structure. Each word is spoken in a single tone; the precise tone values or contours are not yet specified.
 - **Saaeveyiai**, the former name of the people later known as the Merassyilri, is syllabified as **`Saa•eve•yi•ai`**. This is the supplied syllable division of the people-name, not the name of their ancestral language.
 - **Niahagiraiz** is syllabified as **Nia**`•`**ha**`•`**gi**`•`**rai\~z**. This preserves the supplied segmentation and its final `~z` notation; no separate phonetic interpretation of that marker has been specified.
