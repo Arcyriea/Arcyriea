@@ -58,13 +58,13 @@ This loss helps explain why modern Aphyriakar can preserve visual traces of olde
 
 The ancient language names currently associated with the three traditions are:
 
-| Ancestral people / language tradition | Ancient language name | Main writing contribution |
-|---|---|---|
-| Niariekyiais | **Niahagiraiz** | A phonetic alphabet with multi-component word construction; its visual design takes selected calligraphic qualities from Hiragana as inspiration. |
-| Hayakiyiais | **Haein Yaeig Kyi** | Single-character words and meaning-bearing symbols; its basic inventory may use common elementary Chinese characters as a reference for coverage and distribution. |
-| Saaeveyiai (later Merassyilris) | **Maieve`Saayi** | Its own phonetic letter tradition, syllable-block construction, semantic compounds, and inherited modifier conventions. |
+| Ancestral people / language tradition | Ancient language name | Main writing contribution                                                                                                                                          |
+| ------------------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Niariekyiais                          | **Niahagiraiz**       | A phonetic alphabet with multi-component word construction; its visual design takes selected calligraphic qualities from Hiragana as inspiration.                  |
+| Hayakiyiais                           | **Haein Yaeig Kyi**   | Single-character words and meaning-bearing symbols; its basic inventory may use common elementary Chinese characters as a reference for coverage and distribution. |
+| Saaeveyiai (later Merassyilris)       | **Maieve\`Saayi**     | Its own phonetic letter tradition, syllable-block construction, semantic compounds, and inherited modifier conventions.                                            |
 
-The Merassyilri ancestral-language name **Maieve`Saayi** intentionally replaces the earlier recorded form **Maene`Saayi**. It is a deliberate updated name, not a typographical correction to be treated as optional. Its supplied pronunciation is **Mai-eve`Saa-yi**.
+The Merassyilri ancestral-language name **Maieve`Saayi** intentionally replaces the earlier recorded form **Maene`Saayi**. It is a deliberate updated name, not a typographical correction to be treated as optional. Its supplied pronunciation is **Mai-eve\`Saa-yi**.
 
 **Saaeveyiai** is the former name of the people, not the name of their ancestral language. Their later collective name, **Merassyilri**, followed their adoption of Aphyriakar and also reflects the dynasty of the same name.
 
@@ -76,9 +76,17 @@ Niariekyiai's ancestral writing tradition is being developed as a **phonetic alp
 
 **Visual direction:** Niariekyiai may draw on Hiragana's flowing curves, rounded turns, compact proportions, organic balance, and sense of natural calligraphic movement. The resulting signs should nevertheless have their own recognizable silhouettes, stroke paths, proportions, and internal construction. Hiragana is an inspiration for the visual character of the script, not a source from which its individual glyphs should be copied.
 
-**Foundational vowels and phonetic extensions:** the current working foundation uses five base vowel letters, represented in Latin discussion as **A, I, U, E, O**. The design discussion has also identified **V, Q, Y, and L** as possible additions to the phonetic inventory, motivated by sound distinctions or combinations that the Japanese reference inventory does not routinely represent in the same way. These are working inventory directions, not finalized IPA assignments: the precise sound values and letter-series behavior of these additions remain to be specified, particularly the intended value of Q.
+**Foundational vowels and phonetic extensions:** the current working foundation uses five base vowel letters, represented in Latin discussion as **A, I, U, E, O**. The five vowels remain the foundational vowel set; additional vowel qualities are expected to be represented through phonetic modifiers rather than automatically receiving new base vowel letters.
+
+**Shared consonant signs:** several consonant pairs are intended to share a base sign while retaining distinct phonetic identities. **V/W**, **J/Z**, and **L/R** each share one consonant base sign, with a phonetic modifier distinguishing the two readings. **I/Y** is also being developed as a shared sign with modifier-controlled readings, so that the vowel I and the Y sound can be distinguished without requiring wholly separate base signs. These are orthographic mergers only: they do not mean that V and W, J and Z, L and R, or I and Y are the same sound. The exact modifier shapes, default readings, and placement rules remain to be designed.
+
+**Standalone consonant forms:** Niariekyiai needs a way to write consonant sounds that occur without a vowel attached. Such consonants will have a **special visual form** when written independently, rather than simply reusing the ordinary vowel-attached construction unchanged. This gives a consonant a way to stand on its own without inserting an unwritten or artificial vowel. The special form should remain visually related to the consonant's ordinary form so that the two are recognizable as forms of the same phonetic sign. Whether these standalone forms are used only for isolated consonants or also for word-final consonants remains open. This convention concerns how a consonant is written when no vowel accompanies it; it does not establish that every consonant must have a separate base-letter identity, since the shared-sign pairs still use modifiers.
+
+**Convergence-era Q series:** Q was not part of the original **Niahagiraiz** inventory. It was introduced into the later Niariekyiai phonetic repertoire through convergence with **Hayakiyiai**, creating a need to represent a sound absent from the original Niahagiraiz system. Q is intended as a deep, back-of-the-throat consonant, represented provisionally as /q/, with a W-like glide /w/ built into its special pronunciation. The current romanized series is **qua, quy, qu, que, quo**. In these spellings, the `u` after Q signals the inherent W-like glide rather than simply indicating an ordinary U vowel. The intended construction is therefore Q + W-like glide + the following vowel. Plain Q-vowel combinations such as `qa`, `qi`, `qe`, and `qo` are not currently part of this special series. The precise phonetic realization of each combination and the glyph/modifier design remain to be specified. Q should be documented as a convergence-era addition, not as an original Niahagiraiz letter.
 
 Rather than adding a separate base vowel letter for every additional vowel quality, the preferred direction is to use **phonetic modifiers attached to the five existing vowel letters**. A base vowel would retain its identity while a modifier changes its pronunciation or articulation, allowing the script to represent a wider vowel range without continually expanding its foundational vowel set. Possible articulatory dimensions to investigate include rounding, vowel height, or centralization, but no particular modifier shapes, sound outcomes, or combination rules have been finalized. The Latin vowel labels are explanatory transliterations; they do not determine the appearance of the eventual Niariekyiai glyphs.
+
+**Niahagiraiz word-final N:** the ancestral Niariekyiai language **Niahagiraiz** is not expected to use N as a standalone phonetic letter for its word-final N endings. Instead, an appropriate modifier is attached to the corresponding written word to indicate the N ending. This is a word-level marking convention, not a separate N letter. The modifier's exact form, placement, and whether it applies only to word-final N or has a wider function remain to be specified.
 
 These phonetic vowel modifiers must be distinguished from the semantic-modifier experiment discussed below. Phonetic modifiers can be useful within Niariekyiai because they refine how a vowel is pronounced. However, the earlier attempt to apply **semantic** modifiers to Niariekyiai's alphabet produced only limited benefits: phonetic letters represent sounds rather than complete meanings, so semantic marking on those letters cannot do the same work that it can on Hayakiyiai's meaning-bearing characters. The usefulness of phonetic modification therefore does not contradict the limited usefulness of semantic modification on a sound-based alphabet.
 
@@ -168,10 +176,10 @@ The backtick is an inherited feature most consistently associated with the Meras
 
 Two distinct sizes have been assigned different functions:
 
-| Backtick form | Established function | Scope |
-|---|---|---|
-| Larger backtick | Marks the beginning of a sentence. | Sentence-level punctuation. |
-| Smaller backtick | Acts as a reading modifier. | Modifies how written material is read or interpreted. |
+| Backtick form    | Established function               | Scope                                                 |
+| ---------------- | ---------------------------------- | ----------------------------------------------------- |
+| Larger backtick  | Marks the beginning of a sentence. | Sentence-level punctuation.                           |
+| Smaller backtick | Acts as a reading modifier.        | Modifies how written material is read or interpreted. |
 
 The smaller backtick is a **reading modifier**, not a semantic modifier. It can apply either to an individual written component or to an entire written group.
 
@@ -185,14 +193,14 @@ The Ulthyriakyiai system combines components of all three ancestral traditions i
 
 A useful working model is that different written units can serve different purposes within the same text:
 
-| Component type | Main role |
-|---|---|
-| Hayakiyiai-derived semantic character | Represents a word, concept, or meaningful root. |
-| Niariekyiai-derived phonetic alphabet sign | Represents pronunciation, can use phonetic vowel modifiers, and participates in multi-component word construction. |
-| Merassyilri-derived phonetic component and syllable block | Provides a systematic way to construct and represent spoken syllables. |
-| Merassyilri-derived semantic compound | Combines two semantic components with a position-sensitive modifier; moving the modifier changes the resulting meaning. |
-| Hayakiyiai semantic modifier | Occupies one of four corners around a meaning-bearing word or character, with one corner position used per word under the normal convention. |
-| Smaller backtick reading modifier | Changes how an individual component or an entire written group is read; its group-level form is placed below the writing. |
+| Component type                                            | Main role                                                                                                                                    |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hayakiyiai-derived semantic character                     | Represents a word, concept, or meaningful root.                                                                                              |
+| Niariekyiai-derived phonetic alphabet sign                | Represents pronunciation, can use phonetic vowel modifiers, and participates in multi-component word construction.                           |
+| Merassyilri-derived phonetic component and syllable block | Provides a systematic way to construct and represent spoken syllables.                                                                       |
+| Merassyilri-derived semantic compound                     | Combines two semantic components with a position-sensitive modifier; moving the modifier changes the resulting meaning.                      |
+| Hayakiyiai semantic modifier                              | Occupies one of four corners around a meaning-bearing word or character, with one corner position used per word under the normal convention. |
+| Smaller backtick reading modifier                         | Changes how an individual component or an entire written group is read; its group-level form is placed below the writing.                    |
 
 A word does not have to use every component type. Some words may be represented by one meaning-bearing character; others may use multiple phonetic components; still others may mix semantic characters and phonetic signs. The system should not force every word into one spelling pattern.
 
@@ -338,13 +346,13 @@ These are ancestral-language details and should not automatically be used to inf
 
 The following conventions have been specified for modern Ijyiakaryai romanized spellings:
 
-| Spelling | Established sound/value |
-|---|---|
-| `th` | /θ/, the voiceless dental fricative as in English “think”. |
-| `y` | Consonantal /j/ in one role; vocalic /y/ in another role. |
-| `ss` | /sː/, a long or geminated S. |
-| `ph` | /pʰ/, an aspirated P, not /f/. |
-| `r` | /ɹ/, a voiced alveolar approximant, similar to English R. |
+| Spelling | Established sound/value                                    |
+| -------- | ---------------------------------------------------------- |
+| `th`     | /θ/, the voiceless dental fricative as in English “think”. |
+| `y`      | Consonantal /j/ in one role; vocalic /y/ in another role.  |
+| `ss`     | /sː/, a long or geminated S.                               |
+| `ph`     | /pʰ/, an aspirated P, not /f/.                             |
+| `r`      | /ɹ/, a voiced alveolar approximant, similar to English R.  |
 
 An optional vowel-like role for `r` has been discussed but is not a required convention. Its use and pronunciation remain undecided. The value and analysis of other consonants and vowels are not yet fully established.
 
@@ -364,19 +372,20 @@ The exact analysis of recurring `ky` sequences remains undecided. The division `
 
 The following questions remain open and should not be treated as finalized canon until explicitly decided:
 
-1. **Niariekyiai phonetic inventory:** What are the exact IPA values and full letter-series rules for the foundational vowels and the contemplated V, Q, Y, and L additions?
-2. **Niariekyiai vowel modifiers:** Which additional vowel qualities will be represented by modifiers, what articulatory changes will each modifier indicate, and can more than one modifier apply to a base vowel?
-3. **Niariekyiai glyph design:** What are the exact glyph forms, stroke order, proportions, and visual construction rules for the Hiragana-inspired but independently designed alphabet?
-4. **Hayakiyiai base inventory:** Which common or elementary Chinese character list, frequency range, or distribution should guide the initial semantic inventory?
-5. **Hayakiyiai glyph design:** How much should the forms be simplified or redesigned rather than copied directly?
-6. **Merassyilri semantic modifiers:** What is the full inventory of semantic modifiers, and what exact meanings are assigned to each available placement?
-7. **Merassyilri phonetic/semantic interaction:** How do the phonetic syllable-block tradition and the two-component-plus-modifier semantic construction interact in different word types?
-8. **Smaller backtick on an individual component:** The group-level form is established, but the exact attachment and visual placement rule for a modifier applied to a single component still needs definition.
-9. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
-10. **Aeiryiai alphabet design:** What exact letter inventory, glyph forms, spelling conventions, and cross-script rules will Aeiryiai use when representing Kisarakyil and Sakigaraik vocabulary?
-11. **Phuryiai transliteration method:** When Kulsirakyil and Sulmakaraik communities use Phuryiai to transliterate their words, names, or vocabulary for interaction with Ulthyriakyiai descendants, will they use native Phuryiai phonetic components, Aeiryiai, or both depending on context?
-12. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
-13. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
+1. **Niariekyiai phonetic inventory:** What are the complete IPA values and inventory of consonants and vowels? What are the exact readings and modifier rules for the shared I/Y, V/W, J/Z, and L/R signs? What are the full phonetic details of the convergence-era Q series?
+2. **Niariekyiai standalone consonant forms:** What are the special glyph shapes for consonants written without an attached vowel, and do these forms apply only to isolated consonants or also to word-final consonants?
+3. **Niariekyiai phonetic modifiers:** Which additional vowel qualities will be represented by modifiers, what articulatory changes will each modifier indicate, and can more than one modifier apply to a base vowel? What is the exact form and placement of the word-level modifier marking Niahagiraiz word-final N?
+4. **Niariekyiai glyph design:** What are the exact glyph forms, stroke order, proportions, and visual construction rules for the Hiragana-inspired but independently designed alphabet?
+5. **Hayakiyiai base inventory:** Which common or elementary Chinese character list, frequency range, or distribution should guide the initial semantic inventory?
+6. **Hayakiyiai glyph design:** How much should the forms be simplified or redesigned rather than copied directly?
+7. **Merassyilri semantic modifiers:** What is the full inventory of semantic modifiers, and what exact meanings are assigned to each available placement?
+8. **Merassyilri phonetic/semantic interaction:** How do the phonetic syllable-block tradition and the two-component-plus-modifier semantic construction interact in different word types?
+9. **Smaller backtick on an individual component:** The group-level form is established, but the exact attachment and visual placement rule for a modifier applied to a single component still needs definition.
+10. **Syllable-block structure:** What are the exact positional rules for consonant and vowel components in original Merassyilri blocks?
+11. **Aeiryiai alphabet design:** What exact letter inventory, glyph forms, spelling conventions, and cross-script rules will Aeiryiai use when representing Kisarakyil and Sakigaraik vocabulary?
+12. **Phuryiai transliteration method:** When Kulsirakyil and Sulmakaraik communities use Phuryiai to transliterate their words, names, or vocabulary for interaction with Ulthyriakyiai descendants, will they use native Phuryiai phonetic components, Aeiryiai, or both depending on context?
+13. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
+14. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
 
 ## 12. Core design principles
 
