@@ -1,8 +1,8 @@
 # Modern Ijyiakaryai Writing Systems
 
-**Updated reference document — 11 December 2026**
+**Updated reference document — 12 December 2026**
 
-This document consolidates the current worldbuilding decisions about the ancestral languages, the development of the two modern Ijyiakaryai writing systems, and the design direction for the symbolic tradition. This revision incorporates the named cross-script alphabetic adaptation **Aeiryiai**, the refined Niariekyiai visual direction and phonetic-modifier approach, and the distinctions between phonetic and semantic modification. It also retains the established ancestral-language histories and pronunciations, the Saaeveyiai adoption of Aphyriakar before the later Merassyilri renaming, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, digital font implementation, and the ancient guardian networks' connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so proposals are not accidentally treated as canon.
+This document consolidates current worldbuilding decisions about ancestral peoples and languages, ancient political history, the development of the modern Ijyiakaryai writing systems, and the design direction for the symbolic tradition. This revision adds the three-peoples origin and later fragmentation of Ulthyriakyiai, the greater diversity of ancient Ijyiakaryai nations, the five major surviving cultural lineages, and the existence of smaller independent Ijyiakaryai nations whose details may be developed by fans. It also retains the named cross-script alphabetic adaptation **Aeiryiai**, the Niariekyiai visual and phonetic-modifier decisions, the distinctions between phonetic and semantic modification, the Saaeveyiai adoption of Aphyriakar before the later Merassyilri renaming, the separate semantic-modifier systems, the group-level reading marker, ancient-script readability, symbolic-system security and accessibility, digital font implementation, and the ancient guardian networks' connection to surviving Ulthyriakyiai mainframes. Confirmed decisions, working ideas, and unresolved questions are distinguished so proposals are not accidentally treated as canon.
 
 ## 1. Modern Ijyiakaryai: two writing systems
 
@@ -40,13 +40,35 @@ The modern alphabetic system therefore has a relatively direct orthographic rela
 
 ### 2.2 Ulthyriakyiai: a synthesis of three writing traditions
 
-Ulthyriakyiai emerged as the Niariekyiai, Hayakiyiai, and Merassyilri civilizations blended into one civilization. Their writing traditions did not simply remain three separate scripts used side by side. Their components and conventions merged into one integrated symbolic writing tradition.
+Ulthyriakyiai emerged as three distinct ancestral peoples came together into a larger shared civilization. Their ancestral identities are associated with the language names **Niahagiraiz**, **Haein Yaeig Kyi**, and **Maieve`Saayi** (with the supplied pronunciation guide **Mai-eve`Saa-yi**). These names identify the three ancestral traditions; their later successor cultural identities are known as **Niariekyiai**, **Hayakiyiai**, and **Merassyilri**, respectively.
 
-The unified system draws on all three ancestral traditions, while changing how some inherited forms are used. It is a cultural synthesis, not a literal preservation of three untouched scripts.
+Their union created a shared Ulthyriakyiai identity without making the three ancestral peoples indistinguishable. The relationship is broadly reminiscent of a multi-national union such as the United Kingdom: distinct peoples participate in a larger shared political and cultural framework while retaining their own historical identities. This is a structural analogy only, not a direct one-to-one comparison with Earth's history or constitutional arrangements.
 
-The convergence of the three cultures and the emergence of early Phuryiai both predate the Great Elven Tragedy of **18,247 BC**. The tragedy therefore did not create Phuryiai or cause the three cultures to merge; both developments had already taken place.
+Their writing traditions did not simply remain three separate scripts used side by side. Their components and conventions merged into one integrated symbolic writing tradition. The unified system draws on all three ancestral traditions, while changing how some inherited forms are used. It is a cultural synthesis, not a literal preservation of three untouched scripts.
 
-### 2.3 Kulsirakyil and Sulmakaraik: lost symbolic-script heritage
+The three-peoples union eventually fragmented, and the Niariekyiai, Hayakiyiai, and Merassyilri identities again existed as distinct successor peoples or cultural-political groupings. The breakup did not erase their shared Ulthyriakyiai inheritance: their traditions remained closely connected, and Phuryiai continued as a common symbolic legacy. The exact political form of the original union, the cause and process of its breakup, and the breakup's date have not yet been established.
+
+The convergence of the three cultures and the emergence of early Phuryiai both predate the Great Elven Tragedy of **18,247 BC**. The tragedy therefore did not create Phuryiai or cause the three cultures to merge; both developments had already taken place. The timing of the later fragmentation relative to the Great Elven Tragedy remains open.
+
+### 2.3 Ancient Ijyiakaryai nations and surviving cultural lineages
+
+The ancient Ijyiakaryai world contained more nations and political communities than the major cultural groupings that are most prominent today. Before the Great Elven Tragedy, there were numerous Ijyiakaryai nations, rather than only the five major lineages now most readily recognized.
+
+In the present day, five major surviving cultural lineages are especially prominent:
+
+- **Kisarakyil**, associated with the Kulsirakyil heritage.
+- **Sakigaraik**, associated with the Sulmakaraik heritage.
+- **Niariekyiai**, descended from one of the three ancestral Ulthyriakyiai peoples.
+- **Hayakiyiai**, descended from one of the three ancestral Ulthyriakyiai peoples.
+- **Merassyilri**, descended from one of the three ancestral Ulthyriakyiai peoples.
+
+These five names describe major cultural and historical lineages; they should not be read as an exhaustive list of all modern Ijyiakaryai states or as a claim that each lineage is a single country. Additional Ijyiakaryai peoples remain politically independent as smaller nations. Some of these surviving communities may preserve the identities or legacies of ancient peoples and polities, although their individual histories, names, and relationships have not yet been specified.
+
+The ancient political landscape was therefore more diverse than the present-day list of major lineages suggests. Some ancient identities may have become part of larger successor groupings, while others continued as smaller independent nations. The precise number of ancient nations, their borders, and the histories of individual successor communities remain open.
+
+**Fan-created smaller nations:** Some of the smaller independent Ijyiakaryai nations are intentionally being left open for fan worldbuilding. Fans may develop their own national identities, histories, cultures, and other details within the wider setting. No particular fan-created nation, name, territory, or history is established by this document; the process for determining the canon status of individual contributions remains to be defined.
+
+### 2.4 Kulsirakyil and Sulmakaraik: lost symbolic-script heritage
 
 Kulsirakyil and Sulmakaraik also possessed extensive collections and traditions of symbolic writing in antiquity. These were distinct from the Ulthyriakyiai Phuryiai tradition. Much of this older symbolic heritage was lost during a historical tragedy associated with **Isindor**. The exact chronology and circumstances of that loss have not yet been fully established, and it should not automatically be equated with the Great Elven Tragedy of 18,247 BC.
 
@@ -385,7 +407,10 @@ The following questions remain open and should not be treated as finalized canon
 11. **Aeiryiai alphabet design:** What exact letter inventory, glyph forms, spelling conventions, and cross-script rules will Aeiryiai use when representing Kisarakyil and Sakigaraik vocabulary?
 12. **Phuryiai transliteration method:** When Kulsirakyil and Sulmakaraik communities use Phuryiai to transliterate their words, names, or vocabulary for interaction with Ulthyriakyiai descendants, will they use native Phuryiai phonetic components, Aeiryiai, or both depending on context?
 13. **Digital character registry:** Which exact private-use code points will be assigned to Phuryiai characters, and what will the stable glyph inventory and versioning scheme be?
-14. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
+14. **Ulthyriakyiai union and fragmentation:** What political form did the original union take, what caused its eventual fragmentation into three successor identities, and when did the breakup occur relative to the Great Elven Tragedy?
+15. **Ancient and modern Ijyiakaryai nations:** What were the names, locations, and histories of the many ancient nations, and which smaller independent nations survive today?
+16. **Fan-created nations:** What process, if any, will determine how fan-created smaller nations are reviewed and incorporated into canon?
+17. **Encryption design:** Which concrete encryption, authentication, and technical protection methods account for the symbolic system's security advantages?
 
 ## 12. Core design principles
 
