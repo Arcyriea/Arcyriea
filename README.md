@@ -2,7 +2,9 @@
 
 I have some plans that I am building for my civilization:
 [Elven Ijyiakaryai - Writing Systems](Modern_Ijyiakaryai_Writing_Systems.md)
+[Tiariean Realms - Writing Systems](Tiariean_Writing_Systems_and_Verdanian_Influence.md)
 
+Certainly reserve this to store documentations about my important projects and my ongoing lore language projects...
 <!--
 **Arcyriea/Arcyriea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
