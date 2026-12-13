@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-I have some plans that I am building for my civilization:
-[Elven Ijyiakaryai - Writing Systems](Modern_Ijyiakaryai_Writing_Systems.md)
+I have some plans that I am building for my civilization: <br>
+[Elven Ijyiakaryai - Writing Systems](Modern_Ijyiakaryai_Writing_Systems.md)<br>
 [Tiariean Realms - Writing Systems](Tiariean_Writing_Systems_and_Verdanian_Influence.md)
 
 Certainly reserve this to store documentations about my important projects and my ongoing lore language projects...
